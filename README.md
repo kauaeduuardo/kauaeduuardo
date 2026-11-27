@@ -1,28 +1,28 @@
-# Olá! 👋 Eu sou o Kauã
+# Olá! 👋🏼 Eu sou o Kauã
 
-Bem-vindo ao meu perfil! 
+Bem-vindo ao meu perfil!
 
-## 🎓 Formação
+## Formação
 
-- 📚 Cursando **Sistemas de Informação**
-- 🌐 Técnico em **Redes de Computadores**
+- Graduando em **Sistemas de Informação**
+- Técnico em **Redes de Computadores**
 
-## 💻 Atualmente estudando
+## Atualmente estudando
 
-```java
-public class Kaua {
-    String[] estudando = {"Java", "Cybersecurity"};
-    String objetivo = "Criar soluções inovadoras";
-}
-```
+- Cybersecurity
+- Application Security
+- Linux
+- Network Security
 
-## 🚀 Áreas de Interesse
+## Áreas de Interesse
 
-- ☕ Desenvolvimento em Java
-- 🔐 Cibersegurança
+- Segurança da Informação
+- Segurança de Aplicações
+- Segurança de Redes
+- Segurança de Sistemas
 
-## 📫 Como me encontrar
+## Contato
 
-- 📧 Email: [kauaandrade079@gmail.com](mailto:kauaandrade079@gmail.com)
+- Email: [kauaandrade079@gmail.com](mailto:kauaandrade079@gmail.com)
 
 ---
