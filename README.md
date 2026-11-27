@@ -1,27 +1,27 @@
-# Olá! 👋🏼 Eu sou o Kauã
+# Hello! 👋🏼 I'm Kauã
 
-Bem-vindo ao meu perfil!
+Welcome to my profile!
 
-## Formação
+## Education
 
-- Graduando em **Sistemas de Informação**
-- Técnico em **Redes de Computadores**
+- Undergraduate student in **Information Systems**
+- Technical degree in **Computer Networking**
 
-## Atualmente estudando
+## Currently Studying
 
 - Cybersecurity
 - Application Security
 - Linux
 - Network Security
 
-## Áreas de Interesse
+## Areas of Interest
 
-- Segurança da Informação
-- Segurança de Aplicações
-- Segurança de Redes
-- Segurança de Sistemas
+- Information Security
+- Application Security
+- Network Security
+- System Security
 
-## Contato
+## Contact
 
 - Email: [kauaandrade079@gmail.com](mailto:kauaandrade079@gmail.com)
 
